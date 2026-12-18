@@ -1,0 +1,73 @@
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Video */
+.video_container {
+    text-align: center;
+}
+
+.myvideo {
+    width: 100%;
+    max-width: 900px;
+    object-fit: cover;
+}
+
+/* Main Screen */
+.my_screen {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+/* Content */
+.my_content {
+    padding: 15px;
+}
+
+/* Headings */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: blue;
+    margin-top: 20px;
+}
+
+h4 {
+    color: darkgreen;
+}
+
+/* Paragraph */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* List */
+ul {
+    line-height: 2;
+}
+
+/* Horizontal Line */
+hr {
+    border: 1px solid gray;
+}
+
+/* Footer */
+.my_content > p:last-child {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <h2>Contact Form</h2>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name"><br><br>
+
+    <label for="email">Email:</label>
+    <input type="text" id="email"><br><br>
+
+    <label for="contact">Contact:</label>
+    <input type="text" id="contact"><br><br>
+
+    <label for="message">Message:</label>
+    <input type="text" id="message"><br><br>
+
+    <button onclick="handleRegister()">Submit</button>
+
+    <script>
+
+        function handleRegister() {
+
+            let Name = document.getElementById('name').value;
+            let Email = document.getElementById('email').value;
+            let Contact = document.getElementById('contact').value;
+            let Message = document.getElementById('message').value;
+
+            let obj = {
+                'name': Name,
+                'email': Email,
+                'contact': Contact,
+                'message': Message
+            };
+
+            let data = JSON.parse(localStorage.getItem('user')) || [];
+
+            data.push(obj);
+
+            localStorage.setItem('user', JSON.stringify(data));
+
+            alert("Registration Successful!");
+
+        }
+
+    </script>
+
+    <section>
+
+        <h2>Get In Touch</h2>
+
+        <p>
+            Feel free to reach out to me for any software
+            development or data analytics opportunities.
+        </p>
+
+        <ul>
+
+            <li>
+                <strong>Email:</strong>
+                <a href="mailto:abhaykuyadav84@gmail.com">
+                    abhaykuyadav84@gmail.com
+                </a>
+            </li>
+
+            <li>
+                <strong>Phone:</strong> +91 8349496066
+            </li>
+
+            <li>
+                <strong>GitHub:</strong>
+                <a href="https://github.com" target="_blank">
+                    https://github.com
+                </a>
+            </li>
+
+            <li>
+                <strong>Location:</strong>
+                Raipur (C.G.), India
+            </li>
+
+        </ul>
+
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>
+            &copy; 2026 Abhay Ku Yadav.
+            All rights reserved.
+        </p>
+    </footer>
+
+</body>
+
+</html>
